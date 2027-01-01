@@ -48,7 +48,7 @@ jobs:
           # export data of Go releases newer than it supports, so linting with the
           # latest Go breaks whenever Go is released.
           go-version-file: go.mod
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Pinned, like the linter list in .golangci.yaml, so upgrades are explicit.
           # Keep in sync with GOLANGCI_LINT_VERSION in the Makefile.
